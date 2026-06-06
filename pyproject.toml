@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "data-cleaning-agent"
+version = "0.1.0"
+description = "A resume-ready data cleaning agent for CSV and Excel datasets"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.2.0",
+  "openpyxl>=3.1.0",
+  "pydantic>=2.7.0",
+  "duckdb>=1.0.0",
+  "langchain>=0.3.0",
+  "langchain-openai>=0.2.0",
+  "python-dotenv>=1.0.0",
+  "gradio>=4.0.0",
+  "langchain-deepseek>=1.0.1",
+  "langgraph>=1.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+data-cleaning-agent = "data_cleaning_agent.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers"

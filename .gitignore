@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.local
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Agent run outputs (per-run cleaned data + reports — regenerable)
+outputs/
+
+# uv cache
+.uv-cache/
+
+# Logs / temp
+*.log
+.tmp/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/

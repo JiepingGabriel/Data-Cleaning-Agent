@@ -1,0 +1,12 @@
+id,name,city,age,income,phone,order_date
+1,Alice, Beijing ,28,50000,13800138000,2024-01-15
+2,Bob,Shanghai,35,60000,13800138001,2024/02/20
+3,Charlie,beijing,-5,150000,138-0013-8002,invalid-date
+4,Diana,  shanghai,42,80000,NA,2024-03-10
+5,Eve,Guangzhou,35,60000,13800138003,2024-04-01
+1,Alice, Beijing ,28,50000,13800138000,2024-01-15
+6,Frank,BEIJING,28,,null,2024-05-12
+7,Grace,guangzhou,999,30000,13800138004,2024-06-30
+8,Henry,Shenzhen,,75000,13800138005,2024-07-01
+9,Ivy,,35,999999,13800138006,2024/08/15
+10,Jack,Shenzhen,28,55000,NA,2024-09-01
